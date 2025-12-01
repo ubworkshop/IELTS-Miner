@@ -1,0 +1,5 @@
+{
+  "name": "IELTS Context Miner",
+  "description": "An AI-powered tool to extract vocabulary in context from PDF magazines (The Economist, New Scientist) for IELTS preparation.",
+  "requestFramePermissions": []
+}
